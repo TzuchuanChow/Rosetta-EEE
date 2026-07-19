@@ -1,0 +1,32 @@
+# GPU Training Compose Override — Evangelion English Exploration
+# Extends docker-compose.yml with GPU training service.
+#
+# Usage:
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d
+#
+# The trainer runs as a one-shot service. Start training via API:
+#   POST /api/training/start
+
+services:
+  trainer:
+    build:
+      context: .
+      dockerfile: gpu.Dockerfile
+    image: eva-gpu-trainer:latest
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    volumes:
+      - ./data:/app/data
+      - ./training:/app/training
+      - ./.env:/app/.env:ro
+    environment:
+      - HF_HOME=/app/data/models/huggingface
+      - PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+    profiles:
+      - gpu
+    restart: "no"

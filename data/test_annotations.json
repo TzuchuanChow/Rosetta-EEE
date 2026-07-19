@@ -1,0 +1,911 @@
+{
+  "annotations": [
+    {
+      "sentence_id": "8c358681-77f0-45c3-88b9-6e53337b1c95",
+      "text": "Okay...",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x12 - The Jerusalem Duality.720p HDTV.CTU.en.srt",
+      "start_ms": 950000,
+      "end_ms": 950900,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "3a4ea97f-da06-4bf5-b05f-f772edd68102",
+      "text": "Oh, good for me.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x17 - The Tangerine Factor.720p HDTV.DiMENSiON.en.srt",
+      "start_ms": 428800,
+      "end_ms": 430100,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "adfa0912-2cbc-4c6b-b180-7ea920dafcd3",
+      "text": "What?",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x07 - The Dumpling Paradox.720p HDTV.CTU.en.srt",
+      "start_ms": 1232700,
+      "end_ms": 1233700,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "e9088031-417e-4904-9baf-58f470147d60",
+      "text": "Plan your ablutions\nand bodily functions accordingly.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x07 - The Dumpling Paradox.DVDRip.FoV.en.srt",
+      "start_ms": 448030,
+      "end_ms": 450498,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "bb210035-71e2-4865-a64f-f64255551d6b",
+      "text": "If you look at Huygens, light is a wave, as confirmed\nby the double-slit experiments, but then along comes Albert Einstein and discovers that light\nbehaves like particles, too.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x01 - Pilot.720p HDTV.CTU.en.srt",
+      "start_ms": 696800,
+      "end_ms": 707100,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "9c4621e0-3c0c-4788-8df8-a967a0625cd6",
+      "text": "Right?",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x09 - The Cooper-Hofstadter Polarization.DVDRip.FoV.en.srt",
+      "start_ms": 817700,
+      "end_ms": 818724,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "196b5b19-ca34-4ea6-bd4e-c46af37bc51c",
+      "text": "Yes.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x08 - The Grasshopper Experiment.DVDRip.FoV.en.srt",
+      "start_ms": 516165,
+      "end_ms": 517655,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "15830052-30c0-47b7-b011-de1e1f176056",
+      "text": "Hey.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x06 - The Middle Earth Paradigm.DVDRip.FoV.en.srt",
+      "start_ms": 240456,
+      "end_ms": 241980,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "5bc17c7a-5e07-4df9-b8a5-450a914ec070",
+      "text": "Well, she was upset at first, but probably because\nher sister shot somebody.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x02 - The Big Bran Hypothesis.HDTV.XOR.en.srt",
+      "start_ms": 1008923,
+      "end_ms": 1013094,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "65fcd41a-7d78-42f1-ac7f-479b3d759b7c",
+      "text": "Teams are traditionally\nnamed after fierce creatures, thus intimidating one's opponent.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x13 - The Bat Jar Conjecture.720p HDTV.E7.en.srt",
+      "start_ms": 189000,
+      "end_ms": 193700,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "61afe7ea-4bfd-416e-b49a-2e2072599d9d",
+      "text": "I know.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x11 - The Pancake Batter Anomaly.HDTV.FoV.en.srt",
+      "start_ms": 1183783,
+      "end_ms": 1184902,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "26087959-7a38-4a27-a60a-e42da554b876",
+      "text": "Wow.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x17 - The Tangerine Factor.DVDRip.FoV.en.srt",
+      "start_ms": 611394,
+      "end_ms": 613385,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "9dad1d00-6dd2-4372-9264-f45d3816a2f8",
+      "text": "We've been denied access\nto the building, ergo, we are done.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x01 - Pilot.HDTV.XOR.en.srt",
+      "start_ms": 1072760,
+      "end_ms": 1075556,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "77fd8bc5-5d1d-4e47-ac16-38a8eade717b",
+      "text": "Sorry.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x03 - The Fuzzy Boots Corollary.HDTV.XOR.en.srt",
+      "start_ms": 157108,
+      "end_ms": 158118,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "0a84c93a-3ccc-49c1-94f0-4a3e609e8174",
+      "text": "If she Googles \"Leopold Houston,\"\nshe'll find a Facebook page, an online blog depicting\nhis descent into drug use and a desperate yet hopeful\nlisting on eHarmony.com.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.720p HDTV.CTU.en.srt",
+      "start_ms": 516300,
+      "end_ms": 525300,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "d2eca800-d9dc-4c3d-9940-ade1ab53bab3",
+      "text": "Look, now, maybe you have\ndemocracy now in your beloved Russia, but on this Physics Bowl team,\nI rule with an iron fist.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x13 - The Bat Jar Conjecture.720p HDTV.E7.en.srt",
+      "start_ms": 1047400,
+      "end_ms": 1053500,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "7fb72934-7c6d-4fe9-992a-2325aa0a27f6",
+      "text": "I remember one summer\nwhen he was 13, he built a small nuclear\nreactor in the shed and told everybody he was gonna provide\nfree electricity for the whole town.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x04 - The Luminous Fish Effect.HDTV.XOR.en.srt",
+      "start_ms": 835913,
+      "end_ms": 844876,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "f045b58c-8fd4-446d-a9f5-04653e489aef",
+      "text": "Uh, 6:30 is great.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x03 - The Fuzzy Boots Corollary.DVDRip.FoV.en.srt",
+      "start_ms": 752334,
+      "end_ms": 753494,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "5f1e65af-0628-49d9-866c-499cf4b128f5",
+      "text": "Oh, sweet Krishna,\nshake that rupee maker.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x16 - The Peanut Reaction.DVDRip.FoV.en.srt",
+      "start_ms": 1133615,
+      "end_ms": 1138177,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "322e9a04-b394-4723-96e9-d109fba015e0",
+      "text": "Oh, all the time.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x04 - The Luminous Fish Effect.DVDRip.FoV.en.srt",
+      "start_ms": 836985,
+      "end_ms": 838009,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "e534e175-7357-46cb-8073-7cab80f23849",
+      "text": "The string theory research being done\nhere is nothing but a dead end.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x12 - The Jerusalem Duality.720p HDTV.CTU.en.srt",
+      "start_ms": 91499,
+      "end_ms": 94389,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "3f9dbdf8-a0fa-4df8-945e-06c7f6886e73",
+      "text": "I'm fine.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x06 - The Middle Earth Paradigm.HDTV.Caph.en.srt",
+      "start_ms": 1012500,
+      "end_ms": 1015100,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "2fbd9826-f922-4ec4-9b20-cf660acc0c13",
+      "text": "What?!",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x11 - The Pancake Batter Anomaly.720p HDTV.E7.en.srt",
+      "start_ms": 147400,
+      "end_ms": 148300,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "1539f35e-72c1-4fef-9652-7b06ae8df3b3",
+      "text": "Hey, if you guys need a fourth, I'll play.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x07 - The Dumpling Paradox.DVDRip.FoV.en.srt",
+      "start_ms": 213363,
+      "end_ms": 215422,
+      "reason": "simple_greeting"
+    },
+    {
+      "sentence_id": "85f5bdbb-51de-4440-99fc-a2ef51d34a0d",
+      "text": "Thank you.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x05 - The Hamburger Postulate.HDTV.XOR.en.srt",
+      "start_ms": 858791,
+      "end_ms": 859794,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "9eecc10e-f876-4e42-b917-9d36a69832b1",
+      "text": "Oh, God, oh, God, oh, God...",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x16 - The Peanut Reaction.DVDRip.FoV.en.srt",
+      "start_ms": 669285,
+      "end_ms": 672550,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "8e1c25a2-3cab-487d-a7a3-a1489df53cd1",
+      "text": "...and the blue Viper is being operated\nfrom suburban Tel Aviv.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x09 - The Cooper-Hofstadter Polarization.DVDRip.FoV.en.srt",
+      "start_ms": 139489,
+      "end_ms": 143357,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "ea6a0d82-1f1f-4aa3-9fb9-ecd5a91b9093",
+      "text": "On the other hand, some physicists are\nconcerned that if this supercollider works...",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x15 - The Pork Chop Indeterminacy.DVDRip.FoV.en.srt",
+      "start_ms": 1217,
+      "end_ms": 5210,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "e2fe9c2a-2814-45a6-af44-ca272fe78c04",
+      "text": "Apprec...",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x15 - The Pork Chop Indeterminacy.DVDRip.FoV.en.srt",
+      "start_ms": 1166815,
+      "end_ms": 1168806,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "2f45550e-3fbf-45ce-9aa8-d74058ce6e49",
+      "text": "Oh, dear Lord.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x16 - The Peanut Reaction.HDTV.XOR.en.srt",
+      "start_ms": 794828,
+      "end_ms": 796257,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "d8f193b2-5602-4fb7-97d0-3a13e7849de3",
+      "text": "Great.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x03 - The Fuzzy Boots Corollary.HDTV.XOR.en.srt",
+      "start_ms": 784174,
+      "end_ms": 785174,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "6200507d-b048-4059-82ee-b435bbbd62ab",
+      "text": "Right.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x17 - The Tangerine Factor.HDTV.LOL.en.srt",
+      "start_ms": 1035926,
+      "end_ms": 1036655,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "80bb60c9-30be-472f-97b6-631a892e494f",
+      "text": "Hey, guys, check it out.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.HDTV.ASAP.en.srt",
+      "start_ms": 675177,
+      "end_ms": 676548,
+      "reason": "simple_greeting"
+    },
+    {
+      "sentence_id": "5b897cf2-bbbd-427a-ab8a-e1cc4a0b19ed",
+      "text": "Oh, Lord,\nwe thank You for this meal and all of Your bounty.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x04 - The Luminous Fish Effect.HDTV.XOR.en.srt",
+      "start_ms": 901287,
+      "end_ms": 905516,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "bbb9ad43-4bdf-4797-a968-0b7664516ed5",
+      "text": "Okay, Sheldon,\nwhat was it supposed to be?",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x16 - The Peanut Reaction.HDTV.XOR.en.srt",
+      "start_ms": 676473,
+      "end_ms": 678869,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "384a76ca-6fee-45c2-ba4b-6960e4b0d8d5",
+      "text": "Really more to organize,\nyou're not actually dirty, per se.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x02 - The Big Bran Hypothesis.DVDRip.FoV.en.srt",
+      "start_ms": 740423,
+      "end_ms": 743915,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "ad624a4a-65bd-40bd-976f-1df6865433a7",
+      "text": "As a scientist, I reach conclusions\nbased on observation and experimentation.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.DVDRip.FoV.en.srt",
+      "start_ms": 106156,
+      "end_ms": 109751,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "9fed96b1-8bd6-437e-87c9-78fb5c55b3ff",
+      "text": "Hi, Rajesh, this is Lalita Gupta.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x08 - The Grasshopper Experiment.DVDRip.FoV.en.srt",
+      "start_ms": 317667,
+      "end_ms": 319965,
+      "reason": "simple_greeting"
+    },
+    {
+      "sentence_id": "91e6028a-95c0-47f6-a7e4-034c54a23360",
+      "text": "I will drive Sheldon to get a present.\nHoward, you need to get rid of Leonard - for about 2 hours.\n- No problem.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x16 - The Peanut Reaction.720p HDTV.DiMENSiON.en.srt",
+      "start_ms": 486200,
+      "end_ms": 491100,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "1a140e23-9fd1-4b1b-9da9-2996e5f7c32f",
+      "text": "It's from the Institute of\nExperimental Physics, they want us to present our paper on the\nproperties of supersolids at the topical conference of\nBose-Einstein condensates.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x09 - The Cooper-Hofstadter Polarization.HDTV.XOR.en.srt",
+      "start_ms": 233966,
+      "end_ms": 242310,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "4edcda6a-8e64-4490-a7f5-8cc7e2ad3b99",
+      "text": "No, you don't understand.\nDuring acceleration, it needs to stay perfectly level\nand provide...",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x12 - The Jerusalem Duality.HDTV.FoV.en.srt",
+      "start_ms": 548890,
+      "end_ms": 553498,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "23bd1798-b473-4cd8-9a2d-a0b61e436606",
+      "text": "Anyway, in 1935, Erwin Schrodinger, in an attempt to explain the Copenhagen\ninterpretation of quantum physics, he proposed an experiment where a cat is placed in a box\nwith a sealed vial of poison that will break open at a random time.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x17 - The Tangerine Factor.720p HDTV.DiMENSiON.en.srt",
+      "start_ms": 916600,
+      "end_ms": 930600,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "f591f2a0-d642-4c96-b9d4-d8c9525c73a0",
+      "text": "Me, too.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x05 - The Hamburger Postulate.720p HDTV.CTU.en.srt",
+      "start_ms": 456100,
+      "end_ms": 457100,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "dc8b421f-40a4-40ea-a31f-f6af29ec58b8",
+      "text": "Thanks.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x14 - The Nerdvana Annihilation.HDTV.XOR.en.srt",
+      "start_ms": 955412,
+      "end_ms": 956453,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "50126aa4-9ac3-44dd-9947-3492727f5869",
+      "text": "...but nevertheless, we're gonna\nthrow Leonard a birthday party.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x16 - The Peanut Reaction.DVDRip.FoV.en.srt",
+      "start_ms": 304721,
+      "end_ms": 307622,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "ebaa9688-7ebe-4eef-92ec-a64981c5248b",
+      "text": "I finally have time to test my hypothesis\nabout the separation of water molecules...",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x04 - The Luminous Fish Effect.DVDRip.FoV.en.srt",
+      "start_ms": 207757,
+      "end_ms": 211625,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "93058cc7-4211-4603-b458-7f391a61aec6",
+      "text": "Maybe my parents were right.\nMaybe I'd be better off with an Indian girl.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x02 - The Big Bran Hypothesis.DVDRip.FoV.en.srt",
+      "start_ms": 926041,
+      "end_ms": 929670,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "a67c7c84-18f2-4e1c-a4c2-695408fec08f",
+      "text": "Like what? He'll never be\nable to cope with the fact that some 15-year-old kid is smarter\nand more accomplished than he is.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x12 - The Jerusalem Duality.HDTV.FoV.en.srt",
+      "start_ms": 633012,
+      "end_ms": 638891,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "72ac8279-59c7-4670-a2d6-e8c46001f4a3",
+      "text": "Yeah. Well, it's just\nsome quantum mechanics with a little string theory\ndoodling around the edges.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x01 - Pilot.HDTV.XOR.en.srt",
+      "start_ms": 399767,
+      "end_ms": 404591,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "845114a9-1be9-48d2-b9ca-1403a21518ff",
+      "text": "Interesting.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x04 - The Luminous Fish Effect.DVDRip.FoV.en.srt",
+      "start_ms": 381931,
+      "end_ms": 382955,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "d30ff4f1-ff0c-407c-8393-3dab81de0cbd",
+      "text": "Still, by the time we come\nto a stop, we'll be occupying the same space\nas that Buick in front of us, an impossibility that\nnature will quickly resolve into death, mutilation...",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x04 - The Luminous Fish Effect.HDTV.XOR.en.srt",
+      "start_ms": 395666,
+      "end_ms": 404005,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "e79f32e6-5ed5-40e0-bbdc-6988269ef78e",
+      "text": "Fine.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.HDTV.LOL.en.srt",
+      "start_ms": 854150,
+      "end_ms": 855031,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "aaf48d2e-fa8b-466c-adae-12b2b37c5764",
+      "text": "I'm listening.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.HDTV.ASAP.en.srt",
+      "start_ms": 953666,
+      "end_ms": 955508,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "5f5460b7-0f03-47d3-9b6d-99d0a27157ab",
+      "text": "Oh, God, look at this buffet.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x04 - The Luminous Fish Effect.DVDRip.FoV.en.srt",
+      "start_ms": 96279,
+      "end_ms": 98941,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "4aa61b5a-cae2-48e8-8bd2-e0c6348e0dd1",
+      "text": "Hey, Howard, you're a Jew.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x12 - The Jerusalem Duality.DVDRip.FoV.en.srt",
+      "start_ms": 904286,
+      "end_ms": 906948,
+      "reason": "simple_greeting"
+    },
+    {
+      "sentence_id": "e5372f64-2f19-4881-b938-0aaedbbb2744",
+      "text": "My watch is linked to the atomic clock\nin Boulder, Colorado.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.DVDRip.FoV.en.srt",
+      "start_ms": 403753,
+      "end_ms": 407519,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "9edec630-6bca-4d0b-a17d-7b90dda4b5f2",
+      "text": "Hold on.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x08 - The Grasshopper Experiment.720p HDTV.HDQ.en.srt",
+      "start_ms": 1110900,
+      "end_ms": 1111800,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "f3e6d47a-a953-4a5a-9254-b715dbb40260",
+      "text": "Now I've lived my whole life dealing\nwith the fact that my twin brother is, as mom puts it, \"one of God's special, little people\".",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x15 - The Pork Chop Indeterminacy.720p HDTV.CTU.en.srt",
+      "start_ms": 909500,
+      "end_ms": 917100,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "d6638240-7b35-45da-b080-9da58f2c3bb1",
+      "text": "This is just gonna be two weeks\nof moping and tedious emo songs...",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x03 - The Fuzzy Boots Corollary.DVDRip.FoV.en.srt",
+      "start_ms": 541991,
+      "end_ms": 545358,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "ae16b085-221f-4a1b-93b7-031865050c51",
+      "text": "No one would say that. A light year\nis a unit of distance not time.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x17 - The Tangerine Factor.HDTV.LOL.en.srt",
+      "start_ms": 861816,
+      "end_ms": 865044,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "afa24829-eeb9-4b7e-9bf8-3d6f991901cc",
+      "text": "As a result, I've often felt\nlike an outsider-- never really fitting in, which is probably the reason\nfor my substance abuse problem.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.720p HDTV.CTU.en.srt",
+      "start_ms": 912500,
+      "end_ms": 918700,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "ab1dd65d-4912-4b97-a042-4e1443049dc3",
+      "text": "It's okay.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x16 - The Peanut Reaction.720p HDTV.DiMENSiON.en.srt",
+      "start_ms": 1142500,
+      "end_ms": 1143600,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "07e312bf-020f-4e99-a8a7-158ead18b505",
+      "text": "Um, hey, I'm having a party on Saturday, so if you guys are around,\nyou should come on by.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x06 - The Middle Earth Paradigm.HDTV.Caph.en.srt",
+      "start_ms": 65800,
+      "end_ms": 68700,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "9cc85e68-d389-47b5-b060-0be0ab0247b1",
+      "text": "And until recently, I had no idea that\ndespite his lactose intolerance, he can tolerate small amounts\nof non-fat ice cream without producing a noxious\ngas that I maintain, in the right concentration,\ncould be weaponized.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x17 - The Tangerine Factor.720p HDTV.DiMENSiON.en.srt",
+      "start_ms": 713000,
+      "end_ms": 724800,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "3b9c35fa-65ed-474e-a8f6-87b1c4eb2439",
+      "text": "Message received.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x05 - The Hamburger Postulate.720p HDTV.CTU.en.srt",
+      "start_ms": 634900,
+      "end_ms": 636100,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "31ae8b2d-191c-4054-a99f-c90f71e131cf",
+      "text": "Oh, my, she does smell good.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x02 - The Big Bran Hypothesis.HDTV.XOR.en.srt",
+      "start_ms": 899833,
+      "end_ms": 901531,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "ab7835c9-bdaf-4dd0-bc3d-a906f021a867",
+      "text": "Oh, please.\nI admit that spherical chicken joke, - that was hilarious.\n- Thank you.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x09 - The Cooper-Hofstadter Polarization.720p HDTV.HDQ.en.srt",
+      "start_ms": 914700,
+      "end_ms": 918100,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "1e90eff5-2cc2-43f8-9746-d2a3b68850a3",
+      "text": "Oh, my, gherkins and...",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x15 - The Pork Chop Indeterminacy.HDTV.FoV.en.srt",
+      "start_ms": 468001,
+      "end_ms": 470992,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "4e9c8829-a66c-4c76-8ce7-a9094228dfa8",
+      "text": "Oh, good, you're all here.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x12 - The Jerusalem Duality.720p HDTV.CTU.en.srt",
+      "start_ms": 699000,
+      "end_ms": 701000,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "ded3419c-c59a-4a7f-bec7-6f7f4fd0d983",
+      "text": "No.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.HDTV.ASAP.en.srt",
+      "start_ms": 269427,
+      "end_ms": 271943,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "d209102e-f5ac-41db-a8f6-6ba006817411",
+      "text": "So if there's an earthquake\nand the three of us are trapped here, we could be out of food\nby tomorrow afternoon.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x07 - The Dumpling Paradox.HDTV.XOR.en.srt",
+      "start_ms": 401406,
+      "end_ms": 407439,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "988e8d24-d1b1-49e3-b685-d8c9d23e5b1f",
+      "text": "Sure, if you consider being fragged\nby your own troops fun.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x06 - The Middle Earth Paradigm.DVDRip.FoV.en.srt",
+      "start_ms": 62812,
+      "end_ms": 66714,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "440a99a9-6b89-41db-9fed-c80fe19cdc39",
+      "text": "Pretty sure.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x12 - The Jerusalem Duality.720p HDTV.CTU.en.srt",
+      "start_ms": 448100,
+      "end_ms": 449200,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "f254374f-c49c-4539-9449-1a5f2d4e0c14",
+      "text": "Okay.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x06 - The Middle Earth Paradigm.720p HDTV.CTU.en.srt",
+      "start_ms": 69900,
+      "end_ms": 71300,
+      "reason": "short_filler_response"
+    },
+    {
+      "sentence_id": "6ba3be33-f081-4044-b83f-6813c78b8857",
+      "text": "Would you rather go home\nand deal with Sheldon, or have a stranger carve out\nyour corneas with a laser beam?",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x11 - The Pancake Batter Anomaly.HDTV.FoV.en.srt",
+      "start_ms": 930510,
+      "end_ms": 935605,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "84a08bad-f519-4218-9228-601a39aea1f4",
+      "text": "Another example, from the\nfield of Ebola research...\"",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x02 - The Big Bran Hypothesis.HDTV.XOR.en.srt",
+      "start_ms": 1092914,
+      "end_ms": 1095193,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "c04ee8aa-1b57-46dd-9350-ed90ef4c6e5e",
+      "text": "This has to do with the fact\nthat you're a tiny, tiny man who still lives with his mother.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x15 - The Pork Chop Indeterminacy.HDTV.FoV.en.srt",
+      "start_ms": 799426,
+      "end_ms": 803901,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "1df44f6f-197b-4866-9efc-d09c7affaf21",
+      "text": "Not only are there children\nstarving in India, there's an Indian starving right here.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x07 - The Dumpling Paradox.720p HDTV.CTU.en.srt",
+      "start_ms": 932400,
+      "end_ms": 936000,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "7cd10850-2758-4e70-b296-bb52de42823f",
+      "text": "I don't guess.\nAs a scientist, I reach conclusions based on observation\nand experimentation.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.HDTV.LOL.en.srt",
+      "start_ms": 104216,
+      "end_ms": 108861,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "0dfc8a7d-daed-4c46-ad17-90af1c575bb9",
+      "text": "Nevertheless, I do feel obligated\nto point out to you that she did not reject you.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x03 - The Fuzzy Boots Corollary.720p HDTV.YesTV.en.srt",
+      "start_ms": 690800,
+      "end_ms": 697800,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "ebeefa54-4756-4b89-9a1d-45e559c1df7c",
+      "text": "No man should be forced to emblazon\nhis chest with a Bengal tiger...",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x13 - The Bat Jar Conjecture.DVDRip.FoV.en.srt",
+      "start_ms": 216699,
+      "end_ms": 219497,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "d666cfc1-31cc-4ac6-bad7-eb753e2cece7",
+      "text": "Oh, come on, Leonard...",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x03 - The Fuzzy Boots Corollary.DVDRip.FoV.en.srt",
+      "start_ms": 662345,
+      "end_ms": 664870,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "e9c4d702-78f1-4c03-8445-52d2c2955daa",
+      "text": "\"I have a Jacuzzi on my balcony.\nI have a Jacuzzi on my balcony. \" But wait until I tell him\nI've got a time machine on my balcony.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x14 - The Nerdvana Annihilation.DVDRip.FoV.en.srt",
+      "start_ms": 355238,
+      "end_ms": 362811,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "b7dd3d2d-8f56-4367-a25b-f631d6481a1c",
+      "text": "At least I didn't have\nto invent 26 dimensions just to make the math come out.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x01 - Pilot.720p HDTV.CTU.en.srt",
+      "start_ms": 439100,
+      "end_ms": 443000,
+      "reason": "scientific_vocabulary"
+    },
+    {
+      "sentence_id": "45f12c8d-a013-4014-9262-dbb12cda5099",
+      "text": "Starch absorbs fluid\nwhich reduces the amount of vomit available for violent expulsion.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x17 - The Tangerine Factor.720p HDTV.DiMENSiON.en.srt",
+      "start_ms": 1030500,
+      "end_ms": 1035200,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "b2dd1b56-b5f2-4ae5-84f0-2d30245eb04d",
+      "text": "Creepy Tepee.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x10 - The Loobenfeld Decay.HDTV.ASAP.en.srt",
+      "start_ms": 641886,
+      "end_ms": 644327,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "cfeafcc4-c9b3-429b-8793-726962ad0516",
+      "text": "When I was a little boy and got sick,\nwhich was most of the time, my mother would read it to me.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x08 - The Grasshopper Experiment.HDTV.XOR.en.srt",
+      "start_ms": 814770,
+      "end_ms": 819417,
+      "reason": "long_sentence"
+    },
+    {
+      "sentence_id": "04f0209b-555b-45f4-97a4-26e7e8fd8ad2",
+      "text": "We're scientists.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x01 - Pilot.HDTV.XOR.en.srt",
+      "start_ms": 1143265,
+      "end_ms": 1144686,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "3af01991-3fa1-49b6-879a-a1b5c775a9e5",
+      "text": "Ladies and gentlemen, honored daughters, while Mr. Kim,\nby virtue of his youth and naivete, has fallen prey to the inexplicable need\nfor human contact, let me step in and assure you that\nmy research will go on uninterrupted, and that social relationships\nwill continue to baffle and repulse me.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x12 - The Jerusalem Duality.HDTV.FoV.en.srt",
+      "start_ms": 1083573,
+      "end_ms": 1102159,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "68b8b158-cd21-4050-aac7-3b53a9b494eb",
+      "text": "Oh, we tried kissing,\nbut the Earth didn't move.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x03 - The Fuzzy Boots Corollary.HDTV.XOR.en.srt",
+      "start_ms": 526857,
+      "end_ms": 529683,
+      "reason": "filler_phrase"
+    },
+    {
+      "sentence_id": "db60f979-5d1b-43c7-b723-89092547e8d5",
+      "text": "Howard Wolowitz.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x04 - The Luminous Fish Effect.720p HDTV.CTU.en.srt",
+      "start_ms": 140100,
+      "end_ms": 141200,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "1460f70c-2975-4987-95cb-1ef7590851a3",
+      "text": "Hello, Penny.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x06 - The Middle Earth Paradigm.720p HDTV.CTU.en.srt",
+      "start_ms": 773600,
+      "end_ms": 774700,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "e89a4556-0453-4b0a-a06b-41300a5dba93",
+      "text": "...to spare you dealing\nwith the fact that it was my idea.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x09 - The Cooper-Hofstadter Polarization.DVDRip.FoV.en.srt",
+      "start_ms": 323106,
+      "end_ms": 325904,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "13e06526-8cf1-4200-a028-1955f1796574",
+      "text": "This has to do with the fact\nthat you're a tiny man...",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x15 - The Pork Chop Indeterminacy.DVDRip.FoV.en.srt",
+      "start_ms": 803385,
+      "end_ms": 805853,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "303d44ac-d9db-429d-99b2-ecda0292b127",
+      "text": "My God!",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x15 - The Pork Chop Indeterminacy.720p HDTV.CTU.en.srt",
+      "start_ms": 1267200,
+      "end_ms": 1268900,
+      "reason": "very_short_utterance"
+    },
+    {
+      "sentence_id": "6c20a3ad-f581-44a2-9645-6d015ac31de1",
+      "text": "Hello, Hello Kitty.",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x14 - The Nerdvana Annihilation.DVDRip.FoV.en.srt",
+      "start_ms": 1031380,
+      "end_ms": 1033905,
+      "reason": "simple_greeting"
+    },
+    {
+      "sentence_id": "dee63f5d-86b5-44ea-aa3b-1180ca40be2a",
+      "text": "Is it just me,\nor does web chatting with your clothes on\nseem a little pointless?",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x08 - The Grasshopper Experiment.HDTV.XOR.en.srt",
+      "start_ms": 113983,
+      "end_ms": 117842,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "96404abe-ff7d-4475-a634-3fb71defcef3",
+      "text": "That woman is not\ngoing to have sex with you.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x01 - Pilot.720p HDTV.CTU.en.srt",
+      "start_ms": 774800,
+      "end_ms": 776900,
+      "reason": "complex_grammar"
+    },
+    {
+      "sentence_id": "522a4a2e-ebe4-473c-942e-2c42cb87d3fe",
+      "text": "This is a single-decker hamburger,\nwhereas the Big Boy is a double-decker.",
+      "label": true,
+      "source_file": "The Big Bang Theory - 1x05 - The Hamburger Postulate.HDTV.XOR.en.srt",
+      "start_ms": 1151410,
+      "end_ms": 1154433,
+      "reason": "formal_register"
+    },
+    {
+      "sentence_id": "3989f0cf-df30-46f7-8d02-a0b42f7a8181",
+      "text": "Oh, that is so, so...",
+      "label": false,
+      "source_file": "The Big Bang Theory - 1x05 - The Hamburger Postulate.DVDRip.FoV.en.srt",
+      "start_ms": 784667,
+      "end_ms": 788296,
+      "reason": "filler_phrase"
+    }
+  ],
+  "stats": {
+    "total": 100,
+    "positive": 50,
+    "negative": 50,
+    "sources_scanned": 53,
+    "episodes_covered": 17
+  }
+}

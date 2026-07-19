@@ -1,0 +1,140 @@
+# Docker Compose — Evangelion English Exploration
+# =============================================
+# Local development:  docker compose up -d
+# With GPU trainer:   docker compose --profile gpu up -d
+# With all services:  docker compose --profile full up -d
+#
+# Cloud deployment: each service is independently deployable.
+# Set DEPLOY_MODE=cloud and configure remote URLs in .env
+
+services:
+  # ── Web Server ────────────────────────────────────────────────
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./.env:/app/.env:ro
+    environment:
+      - DEPLOY_MODE=${DEPLOY_MODE:-local}
+      - REDIS_URL=redis://redis:6379
+      - CHROMA_MODE=${CHROMA_MODE:-embedded}
+      - CHROMA_HOST=${CHROMA_HOST:-chromadb}
+      - CHROMA_PORT=${CHROMA_PORT:-8001}
+      - AUDIO_WORKER_MODE=${AUDIO_WORKER_MODE:-inline}
+      - GPU_TRAINER_MODE=${GPU_TRAINER_MODE:-local}
+      - GPU_TRAINER_URL=${GPU_TRAINER_URL:-}
+      - LLM_GATEWAY_URL=${LLM_GATEWAY_URL:-}
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ── Arq Worker (audio, background tasks) ──────────────────────
+  worker:
+    build: .
+    command: arq app.services.worker.WorkerSettings
+    volumes:
+      - ./data:/app/data
+      - ./.env:/app/.env:ro
+    environment:
+      - DEPLOY_MODE=${DEPLOY_MODE:-local}
+      - REDIS_URL=redis://redis:6379
+      - LLM_GATEWAY_URL=${LLM_GATEWAY_URL:-}
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ── Redis ─────────────────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  # ── ChromaDB (independent server) ──────────────────────────────
+  chromadb:
+    image: chromadb/chroma:0.5.23
+    ports:
+      - "8001:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+    environment:
+      - IS_PERSISTENT=TRUE
+      - PERSIST_DIRECTORY=/chroma/chroma
+      - ANONYMIZED_TELEMETRY=FALSE
+    profiles:
+      - full
+      - chroma
+    restart: unless-stopped
+
+  # ── GPU Trainer (local GPU) ────────────────────────────────────
+  trainer:
+    build:
+      context: .
+      dockerfile: gpu.Dockerfile
+    image: eva-gpu-trainer:latest
+    command: arq app.services.training_worker.WorkerSettings
+    volumes:
+      - ./data:/app/data
+      - ./training:/app/training
+      - ./.env:/app/.env:ro
+    environment:
+      - REDIS_URL=redis://redis:6379
+      - HF_HOME=/app/data/models/huggingface
+      - PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+    depends_on:
+      redis:
+        condition: service_healthy
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    profiles:
+      - gpu
+      - full
+    restart: unless-stopped
+
+  # ── Frontend ──────────────────────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  # ── LLM Gateway (optional, for rate limiting / fallback) ──────
+  llm-gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: uvicorn app.gateway.main:app --host 0.0.0.0 --port 8100
+    ports:
+      - "8100:8100"
+    volumes:
+      - ./.env:/app/.env:ro
+    environment:
+      - GATEWAY_MODE=true
+    profiles:
+      - full
+      - gateway
+    restart: unless-stopped
+
+volumes:
+  redis_data:
+  chroma_data:

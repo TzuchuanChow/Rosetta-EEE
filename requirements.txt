@@ -1,0 +1,52 @@
+# Language Learning Tool
+# Evangelion English Exploration
+
+# Web Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.19
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.14.0
+aiosqlite==0.20.0
+
+# Subtitle Parsing
+pysubs2==1.7.3
+
+# NLP & ML
+spacy==3.8.3
+textstat==0.7.4
+wordfreq==3.1.1
+sentence-transformers==3.3.1
+chromadb==0.5.23
+scikit-learn==1.6.0
+
+# SetFit Fine-Tuning (Backend C)
+setfit==1.1.1
+peft==0.14.0
+transformers==4.47.1
+torch==2.5.1
+optimum[onnxruntime]==1.23.3
+
+# LLM — OpenAI-compatible (DeepSeek, Qwen, GLM, OpenAI, etc.)
+openai>=1.58.0
+
+# Audio Processing
+ffmpeg-python==0.2.0
+pyloudnorm==0.1.0
+edge-tts==6.1.16
+
+# Export
+genanki==0.13.1
+
+# Background Jobs
+arq==0.26.0
+redis==5.2.1
+
+# Utilities
+pydantic==2.10.3
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+httpx==0.28.1
+aiofiles==24.1.0
