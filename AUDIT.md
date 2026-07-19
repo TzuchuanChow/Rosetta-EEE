@@ -2,7 +2,7 @@
 
 **Audience**: External PM/QA reviewer  
 **State**: Candid internal assessment, not marketing material  
-**Date**: 2026-07-06  
+**Date**: 2026-07-18 (last revision)  
 
 ---
 
@@ -13,24 +13,27 @@
 | Feature | Status | Evidence |
 |---------|--------|----------|
 | **Subtitle parsing** | ✅ Fully working | `test_parse_srt_file`, `test_parse_all_srt_files` pass on real SRT files |
+| **Pre-filtering** | ✅ Fully working | Sound-effect removal, exact dedup within file, near-duplicate flag via embedding cosine > 0.95. Stats reported in upload response. |
 | **LLM client** | ✅ Fully working | `test_chat_basic` calls real DeepSeek API and returns text |
-| **Backend A (Few-Shot LLM)** | ✅ Fully working | `test_backend_a_initialize_and_score` scores sentences with real LLM calls |
+| **Backend A (Few-Shot LLM)** | ✅ Fully working | `test_backend_a_initialize_and_score` scores sentences with real LLM calls. Personal rubric injected into system prompt. |
 | **Backend B (Embedding+Rerank)** | ⚠️ Partially working | `initialize` and `score` implemented; **never run against real data** — all tests skip it because it requires `SetFitModel` import |
-| **Backend C (SetFit)** | ⚠️ Stubbed | `SetFitModel` is conditionally imported; falls back to `None` without GPU. `_train()` calls `self._ensure_model()` which logs a warning and returns a fake score. **Never executed against real data.** |
-| **Backend D (LoRA)** | ⚠️ Stubbed | Same pattern as C. `_ensure_model()` logs a warning `"LoRA model not available — using fallback scoring"`. Returns `0.5` for every sentence. |
-| **Pipeline system** | ✅ Fully working (sans stubbed backends) | `create_default_pipelines` registers 8 pipelines; matrix endpoint works. Any pipeline using backends C/D returns fake scores. |
+| **Backend C (SetFit)** | ⚠️ Stubbed | `SetFitModel` is conditionally imported; falls back to `None` without GPU. `score()` raises `BackendError`. |
+| **Backend D (LoRA)** | ⚠️ Stubbed | Same pattern as C. `is_ready` returns `False`. `score()` raises `BackendError`. |
+| **Pipeline system** | ✅ Fully working (sans stubbed backends) | 6 preset pipelines (setfit/lora removed). Matrix endpoint works. |
 | **CEFR grading** | ✅ Fully working | `test_grade_simple_sentence` and `test_grade_complex_sentence` both pass with real LLM calls |
 | **SM-2 spaced repetition** | ✅ Fully working (algorithm only) | `test_sm2_*` tests all pass. API endpoints for `record`/`stats`/`due` work. **No real user data** — all 12 DB tables have 0 rows. |
 | **Vocabulary extraction** | ✅ Fully working | `test_extract_single_sentence` extracts real words via LLM |
 | **Sentence variants** | ✅ Fully working | `test_generate_variants` generates 4 types via LLM |
 | **Grammar annotation** | ✅ Fully working | `test_annotate_conditional` and `test_annotate_passive` identify real patterns via LLM |
-| **Audio extraction** | ⚠️ Partially working | `audio_extractor.py` uses ffmpeg-python. `_normalize_loudness` uses `pyloudnorm` + `soundfile` — both are real dependencies. **No test** exercises these functions. API smoke tests are skipped when `audioop`/`pydub` missing (stale skip). |
+| **Evaluation** | ✅ Fully working | 80/20 stratified split, accuracy/precision/recall/F1, persisted to `criteria_versions`. Frontend page with metrics table and F1 bar. |
+| **Personal rubric** | ✅ Fully working | RubricGenerator generates user criteria from annotations via LLM. Injected into Backend A's system prompt. |
+| **Audio extraction** | ⚠️ Partially working | `audio_extractor.py` uses ffmpeg-python. **No test** exercises these functions. |
 | **Translation + TTS** | ✅ Fully working | `test_translate_idiomatic`, `test_translate_batch`, `test_generate_learning_card` all pass with real LLM calls |
 | **Context summarizer** | ✅ Fully working | `test_summarize` generates real LLM summaries |
-| **GPU training API** | ⚠️ Stubbed | `training_routes.py` and `training_worker.py` exist. The worker starts a subprocess to run `python train_lora.py`. **No test calls it.** arq is conditionally imported. |
-| **LLM Gateway** | ⚠️ Partially working | `gateway/main.py` exists, rate limiting and retry implemented. **No test exercises it.** |
-| **Frontend** | ⚠️ Partially working | `npm run build` fails with 11 TypeScript errors (unused imports, missing variable, implicit `any`). These are pre-existing errors, not caused by recent changes. |
-| **Anki export** | ⚠️ Untested | `export_service.py` uses `genanki`. No test calls it. `python-multipart` and `aiofiles` were missing at runtime but installed ad-hoc. |
+| **GPU training API** | ⚠️ Stubbed | `training_routes.py` and `training_worker.py` exist. **No test calls it.** |
+| **LLM Gateway** | ⚠️ Untested | `gateway/main.py` exists. **No test exercises it.** |
+| **Frontend** | ✅ Builds successfully | `npm run build` passes with 0 errors. 9 pages, blind mode, keyboard shortcuts, context display. |
+| **Anki export** | ⚠️ Untested | `export_service.py` uses `genanki`. No test calls it. |
 
 ### 1.2 Database Reality
 
@@ -82,23 +85,24 @@ The synthetic annotations in `data/test_annotations.json` are:
 
 ## 3. Known Issues
 
-### 3.1 Code Quality Issues
+### 3.1 Code Quality Issues (Fixed)
 
-| Issue | File:Line | Severity |
-|-------|-----------|----------|
-| `except Exception:` without logging or re-raise | 35+ locations across `app/api/`, `app/services/`, `app/backends/` | **High** — silent failures |
-| `# type: ignore[assignment]` for conditional imports | `app/services/audio_worker.py:148`, `app/services/training_worker.py:20-21`, `app/backends/setfit_classifier.py:36-38` | **Medium** — type safety lost |
-| `# pragma: no cover` on conditional import blocks | `app/services/audio_worker.py:147`, `app/services/training_worker.py:19` | **Low** — test coverage gap |
-| `# type: ignore[import-untyped]` on ffmpeg/soundfile imports | `app/services/audio_extractor.py:17,19,20` | **Low** — no types for those packages |
-| API smoke tests skip via `pytest.importorskip("pydub")` | `tests/test_e2e.py:445-446` | **Medium** — stale skip; pydub was removed, but skip still references it. Actually `importorskip` checks whether the module *can be imported*, not whether it's used. This is a harmless leftover but confusing. |
+| Issue | File:Line | Severity | Status |
+|-------|-----------|----------|--------|
+| `except Exception:` without logging or re-raise | 16 locations across `app/`, `app/services/` | **Medium** | ✅ All documented with comments explaining why swallowing is justified |
+| `ValueError.from_exception()` doesn't exist | `app/services/audio_worker.py:67,92,117,135` | **High** | ✅ Fixed — replaced with `str(exc)` |
+| `_sklearn_train_test_split` typo | `app/backends/setfit_classifier.py:45` | **Medium** | ✅ Fixed — renamed to `_train_test_split` |
+| `# type: ignore[assignment]` for conditional imports | `app/services/audio_worker.py:148`, `app/services/training_worker.py:20-21`, `app/backends/setfit_classifier.py:36-38` | **Low** | ✅ Acceptable for conditional imports |
+| `# pragma: no cover` on conditional import blocks | `app/services/audio_worker.py:147`, `app/services/training_worker.py:19` | **Low** | ✅ Acceptable for import guards |
+| API smoke tests skip via stale `pytest.importorskip("pydub")` | `tests/test_e2e.py:445-446` | **Low** | Stale skip but harmless |
 
 ### 3.2 Logic Bugs
 
-| Bug | File:Line | Detail |
-|-----|-----------|--------|
-| `ValueError.from_exception` doesn't exist | `app/services/audio_worker.py:67,92,117,135` | `ValueError` has no `from_exception` class method. This would raise `AttributeError` at runtime if the error path is hit. |
-| `_sklearn_train_test_split` typo | `app/backends/setfit_classifier.py:45` | Should be `train_test_split` from `sklearn.model_selection`. The variable name has an extra `_train`. |
-| `.env` list parsing broken for some keys | `app/config.py:9-15` | `TTS_LANGUAGES` and `CORS_ORIGINS` use `BeforeValidator(_parse_list)` — if the `.env` file contains these keys, the validator will parse them. But Pydantic reads `.env` as strings, so `"fr,es,de"` becomes `["fr", "es", "de"]`. This is correct but fragile: if a key is missing from `.env` entirely, the default *list literal* is used, which is fine. **No known defect**, but worth noting the implicit behavior. |
+| Bug | File:Line | Detail | Status |
+|-----|-----------|--------|--------|
+| `ValueError.from_exception` doesn't exist | `app/services/audio_worker.py:67,92,117,135` | Would raise `AttributeError` at runtime | ✅ Fixed |
+| `_sklearn_train_test_split` typo | `app/backends/setfit_classifier.py:45` | Should be `train_test_split` | ✅ Fixed |
+| Embedding model discrepancy | `app/services/feature_extractor.py:61` | Default was `all-MiniLM-L6-v2` (384-dim) vs config `all-mpnet-base-v2` (768-dim) | ✅ Fixed — now reads from config |
 
 ### 3.3 Missing Features & Stubs
 

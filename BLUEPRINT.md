@@ -2,6 +2,7 @@
 
 **Audience**: Design partner who has read AUDIT.md  
 **Purpose**: Map intent, structure, and extension seams for co-designing future work  
+**Date**: 2026-07-18 (last revision)
 **Not**: A repeat of audit findings, bug list, or test coverage  
 
 ---
@@ -150,7 +151,46 @@ This is the core interaction surface.
 
 **API endpoints consumed**: `exportApi.export()`, `exportApi.preview()`, `exportApi.history()`, `exportApi.getDownloadUrl()`
 
-### 1.8 Pages Without Frontend Implementation
+### 1.8 Evaluation Page (`/evaluation`)
+
+**Components**: "Run Evaluation" button, F1 score bar, metrics history table.
+
+**User actions**:
+- Click "Run Evaluation" → `GET /api/evaluation/run?backend_name=fewshot_llm`
+- Sees results: accuracy, precision, recall, F1 displayed as percentages
+- Metrics history table shows all past evaluation runs with version numbers
+
+**What happens**: The evaluation service seeds the database with synthetic annotations if empty, performs a stratified 80/20 train/test split, initializes Backend A with 80% training data, scores the held-out 20%, and persists metrics to `criteria_versions`.
+
+### 1.9 Annotation Enhancements
+
+**Blind mode** (default ON, toggle in page header):
+- Score badge, CEFR badge, and explanation are hidden until the user submits their label
+- After submission: all hidden elements are revealed with an agree/disagree indicator
+- Toggle persists in localStorage
+
+**Context sentences**:
+- 2 sentences before and 2 after the current sentence are fetched by index from the same source file
+- Displayed above/below the main card in dimmed, smaller text
+- No LLM calls needed — fetched via `GET /api/upload/{source_id}/sentences`
+
+**Keyboard shortcuts**:
+- `1`-`5` → Worth Learning + category (vocabulary/idiom/pattern/cultural/other)
+- `Space` → Not Sure (skip)
+- `x` → Skip
+- `a`/`d` → legacy positive/negative
+- Hint row shown below the card in blind mode
+
+### 1.10 Pre-Filtering at Upload
+
+When a subtitle file is uploaded, the parser now:
+1. **Sound-effect removal**: Lines matching `[laughter]`, `[music]`, `(applause)`, etc. are discarded
+2. **Exact dedup**: Identical text within the same file is removed (first occurrence kept)
+3. **Near-duplicate flagging**: After parsing, sentence embeddings are computed and compared against all existing sentences in the DB. Any with cosine similarity > 0.95 gets `duplicate_of` set to the existing sentence ID and `is_filtered = True`
+
+The upload response reports per-file stats: `total_events`, `filtered_count`, `merged_count`, `sound_effect_count`, `exact_deduped`, `near_deduped`.
+
+### 1.11 Pages Without Frontend Implementation
 
 These have **API endpoints but no frontend page**:
 
